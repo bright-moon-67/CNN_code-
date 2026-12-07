@@ -1,0 +1,33 @@
+# E05: 通道数扩大至40/80/160
+model_name: MiniResNet_Intel6_Swish_E05_Wide
+img_size: 64
+batch_size: 64
+epochs: 30
+optimizer: adamw
+lr: 0.001
+weight_decay: 0.01
+default_activation: swish
+
+layers:
+  # Stem: (N, 3, 64, 64) -> (N, 40, 64, 64)
+  - {type: conv2d, in_c: 3, out_c: 40, k: 3, stride: 1, pad: 1}
+  - {type: batchnorm2d, c: 40}
+  - {type: activation}
+
+  # Stage 1: (N, 80, 32, 32)
+  - {type: resblock, in_c: 40, out_c: 80, stride: 2}
+  - {type: resblock, in_c: 80, out_c: 80, stride: 1}
+
+  # Stage 2: (N, 160, 16, 16)
+  - {type: resblock, in_c: 80, out_c: 160, stride: 2}
+  - {type: resblock, in_c: 160, out_c: 160, stride: 1}
+
+  # Channel fusion
+  - {type: conv1x1, in_c: 160, out_c: 160, stride: 1}
+  - {type: batchnorm2d, c: 160}
+  - {type: activation}
+
+  # Classification head
+  - {type: global_avgpool}
+  - {type: dropout, p: 0.2}
+  - {type: linear, in_f: 160, out_f: 6}

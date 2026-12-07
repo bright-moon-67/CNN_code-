@@ -1,0 +1,35 @@
+model_name: MiniResNet_Intel6_Swish_Res96_LightStage3
+img_size: 96
+batch_size: 64
+epochs: 45
+optimizer: adamw
+lr: 0.001
+weight_decay: 0.01
+warmup_epochs: 3
+default_activation: swish
+color_jitter: 0.15
+label_smoothing: 0.1
+drop_last: true
+bn_momentum: 0.05
+avg_downsample: true
+zero_init_residual: true
+
+layers:
+  # Stem: 96×96 → 48×48
+  - {type: conv2d, in_c: 3, out_c: 32, k: 3, stride: 2, pad: 1}
+  - {type: batchnorm2d, c: 32}
+  - {type: activation}
+
+  # Stage 1: 48×48 → 24×24
+  - {type: resblock, in_c: 32, out_c: 64, stride: 2}
+  - {type: resblock, in_c: 64, out_c: 64, stride: 1}
+
+  # Stage 2: 24×24 → 12×12
+  - {type: resblock, in_c: 64, out_c: 128, stride: 2}
+  - {type: resblock, in_c: 128, out_c: 128, stride: 1}
+
+  # Stage 3: 12×12 → 6×6
+  - {type: resblock, in_c: 128, out_c: 160, stride: 2}
+  - {type: global_avgpool}
+  - {type: dropout, p: 0.2}
+  - {type: linear, in_f: 160, out_f: 6}
