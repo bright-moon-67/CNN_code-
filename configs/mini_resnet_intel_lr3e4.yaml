@@ -1,0 +1,27 @@
+model_name: MiniResNet_Intel6_Swish_LR3e4
+img_size: 64
+batch_size: 64
+epochs: 30
+optimizer: adamw
+lr: 0.0003
+weight_decay: 0.01
+default_activation: swish
+
+layers:
+  - {type: conv2d, in_c: 3, out_c: 32, k: 3, stride: 1, pad: 1}
+  - {type: batchnorm2d, c: 32}
+  - {type: activation}
+
+  - {type: resblock, in_c: 32, out_c: 64, stride: 2}
+  - {type: resblock, in_c: 64, out_c: 64, stride: 1}
+
+  - {type: resblock, in_c: 64, out_c: 128, stride: 2}
+  - {type: resblock, in_c: 128, out_c: 128, stride: 1}
+
+  - {type: conv1x1, in_c: 128, out_c: 128, stride: 1}
+  - {type: batchnorm2d, c: 128}
+  - {type: activation}
+
+  - {type: global_avgpool}
+  - {type: dropout, p: 0.2}
+  - {type: linear, in_f: 128, out_f: 6}

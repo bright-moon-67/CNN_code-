@@ -11,8 +11,11 @@ def rel_error(a, b):
 
 
 def check_layer_input_grad(name, layer, x, eps=1e-3):
+    # 数值差分全程使用 float64：float32 前向的舍入误差会淹没 eps 级别的扰动，
+    # 导致 BN / 残差块等统计量相关层的校验结果失真。
+    x = x.astype(np.float64)
     out = layer.forward(x)
-    dout = np.random.randn(*out.shape).astype(np.float32)
+    dout = np.random.randn(*out.shape).astype(np.float64)
     dx_analytic = layer.backward(dout)
 
     dx_num = np.zeros_like(x)

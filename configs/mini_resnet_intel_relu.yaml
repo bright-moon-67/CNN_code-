@@ -1,0 +1,32 @@
+model_name: MiniResNet_Intel6_ReLU
+img_size: 64
+batch_size: 64
+epochs: 30
+optimizer: adamw
+lr: 0.001
+weight_decay: 0.01
+default_activation: relu
+
+layers:
+  # Stem: (N, 3, 64, 64) -> (N, 32, 64, 64)
+  - {type: conv2d, in_c: 3, out_c: 32, k: 3, stride: 1, pad: 1}
+  - {type: batchnorm2d, c: 32}
+  - {type: activation}     #  - {type: activation, name: swish}
+
+  # Stage 1 (含 1x1 卷积下采样残差分支): -> (N, 64, 32, 32)
+  - {type: resblock, in_c: 32, out_c: 64, stride: 2}
+  - {type: resblock, in_c: 64, out_c: 64, stride: 1}   # - {type: resblock, in_c: 32, out_c: 64, stride: 2, act: swish}
+
+  # Stage 2 (含 1x1 卷积下采样残差分支): -> (N, 128, 16, 16)
+  - {type: resblock, in_c: 64, out_c: 128, stride: 2}
+  - {type: resblock, in_c: 128, out_c: 128, stride: 1}
+
+  # 1x1 通道融合层: -> (N, 128, 16, 16)
+  - {type: conv1x1, in_c: 128, out_c: 128, stride: 1}
+  - {type: batchnorm2d, c: 128}
+  - {type: activation}
+
+  # 分类头: -> (N, 6)
+  - {type: global_avgpool}
+  - {type: dropout, p: 0.2}
+  - {type: linear, in_f: 128, out_f: 6}
