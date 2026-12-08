@@ -1,0 +1,16 @@
+已启动 7 组学习率实验，等待完成。
+outputs/batch4_lr/resnet-lr1e4/seed-44 exit_code=0
+outputs/batch4_lr/resnet-lr3e4/seed-42 exit_code=0
+outputs/batch4_lr/resnet-lr3e4/seed-43 exit_code=0
+outputs/batch4_lr/resnet-lr3e4/seed-44 exit_code=0
+outputs/batch4_lr/resnet-lr1e2/seed-42 exit_code=0
+outputs/batch4_lr/resnet-lr1e2/seed-43 exit_code=0
+outputs/batch4_lr/resnet-lr1e2/seed-44 exit_code=0
+outputs/batch4_lr/resnet-lr1e2/seed-42/train.log:训练完成！最优测试集准确率: 90.63%，结果已保存至 outputs/batch4_lr/resnet-lr1e2/seed-42
+outputs/batch4_lr/resnet-lr1e2/seed-43/train.log:训练完成！最优测试集准确率: 90.80%，结果已保存至 outputs/batch4_lr/resnet-lr1e2/seed-43
+outputs/batch4_lr/resnet-lr1e2/seed-44/train.log:训练完成！最优测试集准确率: 91.43%，结果已保存至 outputs/batch4_lr/resnet-lr1e2/seed-44
+outputs/batch4_lr/resnet-lr1e4/seed-44/train.log:训练完成！最优测试集准确率: 87.27%，结果已保存至 outputs/batch4_lr/resnet-lr1e4/seed-44
+outputs/batch4_lr/resnet-lr3e4/seed-42/train.log:训练完成！最优测试集准确率: 89.43%，结果已保存至 outputs/batch4_lr/resnet-lr3e4/seed-42
+outputs/batch4_lr/resnet-lr3e4/seed-43/train.log:训练完成！最优测试集准确率: 89.60%，结果已保存至 outputs/batch4_lr/resnet-lr3e4/seed-43
+outputs/batch4_lr/resnet-lr3e4/seed-44/train.log:训练完成！最优测试集准确率: 89.70%，结果已保存至 outputs/batch4_lr/resnet-lr3e4/seed-44
+batch_exit_code=0 end=2026-12-08T23:27:31+08:00
