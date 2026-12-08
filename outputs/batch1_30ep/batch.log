@@ -1,0 +1,18 @@
+已启动 8 组实验，等待完成。
+outputs/batch1_30ep/cnn-swish/seed-44 exit_code=0
+outputs/batch1_30ep/E04_Deep/seed-43 exit_code=0
+outputs/batch1_30ep/E04_Deep/seed-44 exit_code=0
+outputs/batch1_30ep/E05_Wide/seed-43 exit_code=0
+outputs/batch1_30ep/E05_Wide/seed-44 exit_code=0
+outputs/batch1_30ep/E06_Stage3/seed-43 exit_code=0
+outputs/batch1_30ep/E06_Stage3/seed-44 exit_code=0
+outputs/batch1_30ep/resnet-relu/seed-42 exit_code=0
+outputs/batch1_30ep/E04_Deep/seed-43/train.log:训练完成！最优测试集准确率: 90.33%，结果已保存至 outputs/batch1_30ep/E04_Deep/seed-43
+outputs/batch1_30ep/E04_Deep/seed-44/train.log:训练完成！最优测试集准确率: 91.03%，结果已保存至 outputs/batch1_30ep/E04_Deep/seed-44
+outputs/batch1_30ep/E05_Wide/seed-43/train.log:训练完成！最优测试集准确率: 91.07%，结果已保存至 outputs/batch1_30ep/E05_Wide/seed-43
+outputs/batch1_30ep/E05_Wide/seed-44/train.log:训练完成！最优测试集准确率: 91.13%，结果已保存至 outputs/batch1_30ep/E05_Wide/seed-44
+outputs/batch1_30ep/E06_Stage3/seed-43/train.log:训练完成！最优测试集准确率: 91.50%，结果已保存至 outputs/batch1_30ep/E06_Stage3/seed-43
+outputs/batch1_30ep/E06_Stage3/seed-44/train.log:训练完成！最优测试集准确率: 90.90%，结果已保存至 outputs/batch1_30ep/E06_Stage3/seed-44
+outputs/batch1_30ep/cnn-swish/seed-44/train.log:训练完成！最优测试集准确率: 90.10%，结果已保存至 outputs/batch1_30ep/cnn-swish/seed-44
+outputs/batch1_30ep/resnet-relu/seed-42/train.log:训练完成！最优测试集准确率: 91.07%，结果已保存至 outputs/batch1_30ep/resnet-relu/seed-42
+batch_exit_code=0 end=2026-12-08T20:27:33+08:00

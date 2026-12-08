@@ -1,0 +1,15 @@
+E01_MiniResNet_Res96 start=2026-12-07T18:54:12+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E01_MiniResNet_Res96.yaml seed=42
+E01_MiniResNet_Res96 exit_code=0 end=2026-12-07T19:07:01+08:00
+E02_MiniResNet_Res128 start=2026-12-07T19:07:01+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E02_MiniResNet_Res128.yaml seed=42
+parallel_start=2026-12-07T19:10:21+08:00 preserved_E02_pid=19754
+E03_MiniResNet_Epoch60 start=2026-12-07T19:10:21+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E03_MiniResNet_Epoch60.yaml seed=42 mode=parallel
+E04_MiniResNet_Deep start=2026-12-07T19:10:21+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E04_MiniResNet_Deep.yaml seed=42 mode=parallel
+E05_MiniResNet_Wide start=2026-12-07T19:10:21+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E05_MiniResNet_Wide.yaml seed=42 mode=parallel
+E06_MiniResNet_Stage3 start=2026-12-07T19:10:21+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E06_MiniResNet_Stage3.yaml seed=42 mode=parallel
+E06_MiniResNet_Stage3 exit_code=0 end=2026-12-07T19:36:58+08:00
+E04_MiniResNet_Deep exit_code=0 end=2026-12-07T19:38:18+08:00
+E05_MiniResNet_Wide exit_code=0 end=2026-12-07T19:38:21+08:00
+E03_MiniResNet_Epoch60 exit_code=0 end=2026-12-07T19:47:11+08:00
+E02_MiniResNet_Res128 exit_code=0 end=2026-12-07T19:59:00+08:00
+E03_MiniResNet_Epoch60 start=2026-12-07T19:59:00+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E03_MiniResNet_Epoch60.yaml seed=42
+E02_MiniResNet_Res128 exit_code=0 end=2026-12-07T19:59:01+08:00

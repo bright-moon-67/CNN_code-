@@ -1,0 +1,33 @@
+# E03: 仅延长训练至60轮
+model_name: MiniResNet_Intel6_Swish_E03_Epoch60
+img_size: 64
+batch_size: 64
+epochs: 60
+optimizer: adamw
+lr: 0.001
+weight_decay: 0.01
+default_activation: swish
+
+layers:
+  # Stem: (N, 3, 64, 64) -> (N, 32, 64, 64)
+  - {type: conv2d, in_c: 3, out_c: 32, k: 3, stride: 1, pad: 1}
+  - {type: batchnorm2d, c: 32}
+  - {type: activation}
+
+  # Stage 1: (N, 64, 32, 32)
+  - {type: resblock, in_c: 32, out_c: 64, stride: 2}
+  - {type: resblock, in_c: 64, out_c: 64, stride: 1}
+
+  # Stage 2: (N, 128, 16, 16)
+  - {type: resblock, in_c: 64, out_c: 128, stride: 2}
+  - {type: resblock, in_c: 128, out_c: 128, stride: 1}
+
+  # Channel fusion
+  - {type: conv1x1, in_c: 128, out_c: 128, stride: 1}
+  - {type: batchnorm2d, c: 128}
+  - {type: activation}
+
+  # Classification head
+  - {type: global_avgpool}
+  - {type: dropout, p: 0.2}
+  - {type: linear, in_f: 128, out_f: 6}

@@ -1,0 +1,38 @@
+group=gelu seed=44 config=configs/mini_resnet_intel.yaml start=2026-12-07T17:17:10+08:00
+[1/3] 加载 Intel Image Classification (64x64)...
+训练集: 14034 张 | 测试集: 3000 张
+[2/3] 构建声明式网络: MiniResNet_Intel6_GELU | 后端: GPU
+可训练参数总量: 676,742
+[3/3] 开始训练...
+Epoch [01/30] (79.9s) lr=0.00100 | Train Loss: 0.8953 Acc: 65.48% | Test Loss: 0.7189 Acc: 73.00% (Best: 73.00%)
+Epoch [02/30] (80.4s) lr=0.00100 | Train Loss: 0.6235 Acc: 77.51% | Test Loss: 0.5800 Acc: 77.93% (Best: 77.93%)
+Epoch [03/30] (80.0s) lr=0.00099 | Train Loss: 0.5443 Acc: 80.32% | Test Loss: 0.5525 Acc: 79.30% (Best: 79.30%)
+Epoch [04/30] (80.1s) lr=0.00098 | Train Loss: 0.4789 Acc: 82.93% | Test Loss: 0.4316 Acc: 84.83% (Best: 84.83%)
+Epoch [05/30] (79.9s) lr=0.00096 | Train Loss: 0.4357 Acc: 84.39% | Test Loss: 0.4715 Acc: 82.73% (Best: 84.83%)
+Epoch [06/30] (80.1s) lr=0.00093 | Train Loss: 0.4069 Acc: 85.50% | Test Loss: 0.3969 Acc: 86.03% (Best: 86.03%)
+Epoch [07/30] (80.2s) lr=0.00091 | Train Loss: 0.3784 Acc: 86.48% | Test Loss: 0.4009 Acc: 84.53% (Best: 86.03%)
+Epoch [08/30] (80.1s) lr=0.00087 | Train Loss: 0.3557 Acc: 87.62% | Test Loss: 0.3950 Acc: 85.37% (Best: 86.03%)
+Epoch [09/30] (80.0s) lr=0.00084 | Train Loss: 0.3430 Acc: 87.83% | Test Loss: 0.3542 Acc: 86.87% (Best: 86.87%)
+Epoch [10/30] (80.0s) lr=0.00080 | Train Loss: 0.3303 Acc: 88.46% | Test Loss: 0.3822 Acc: 85.80% (Best: 86.87%)
+Epoch [11/30] (61.5s) lr=0.00075 | Train Loss: 0.3067 Acc: 89.05% | Test Loss: 0.4210 Acc: 85.10% (Best: 86.87%)
+Epoch [12/30] (61.1s) lr=0.00071 | Train Loss: 0.2957 Acc: 89.42% | Test Loss: 0.3265 Acc: 87.97% (Best: 87.97%)
+Epoch [13/30] (61.2s) lr=0.00066 | Train Loss: 0.2850 Acc: 89.75% | Test Loss: 0.3210 Acc: 88.93% (Best: 88.93%)
+Epoch [14/30] (61.2s) lr=0.00061 | Train Loss: 0.2786 Acc: 89.82% | Test Loss: 0.2969 Acc: 89.63% (Best: 89.63%)
+Epoch [15/30] (61.1s) lr=0.00056 | Train Loss: 0.2616 Acc: 90.84% | Test Loss: 0.2862 Acc: 89.70% (Best: 89.70%)
+Epoch [16/30] (61.1s) lr=0.00051 | Train Loss: 0.2479 Acc: 91.13% | Test Loss: 0.2982 Acc: 89.80% (Best: 89.80%)
+Epoch [17/30] (61.2s) lr=0.00045 | Train Loss: 0.2228 Acc: 92.11% | Test Loss: 0.3045 Acc: 89.83% (Best: 89.83%)
+Epoch [18/30] (61.1s) lr=0.00040 | Train Loss: 0.2243 Acc: 91.73% | Test Loss: 0.3070 Acc: 89.37% (Best: 89.83%)
+Epoch [19/30] (61.2s) lr=0.00035 | Train Loss: 0.2034 Acc: 92.65% | Test Loss: 0.2866 Acc: 90.30% (Best: 90.30%)
+Epoch [20/30] (61.0s) lr=0.00030 | Train Loss: 0.1934 Acc: 93.11% | Test Loss: 0.2862 Acc: 90.23% (Best: 90.30%)
+Epoch [21/30] (61.1s) lr=0.00026 | Train Loss: 0.1869 Acc: 93.35% | Test Loss: 0.2806 Acc: 90.30% (Best: 90.30%)
+Epoch [22/30] (61.1s) lr=0.00021 | Train Loss: 0.1781 Acc: 93.57% | Test Loss: 0.2729 Acc: 90.90% (Best: 90.90%)
+Epoch [23/30] (61.2s) lr=0.00017 | Train Loss: 0.1653 Acc: 93.92% | Test Loss: 0.2705 Acc: 91.10% (Best: 91.10%)
+Epoch [24/30] (61.2s) lr=0.00014 | Train Loss: 0.1517 Acc: 94.60% | Test Loss: 0.2776 Acc: 90.77% (Best: 91.10%)
+Epoch [25/30] (61.1s) lr=0.00010 | Train Loss: 0.1445 Acc: 94.88% | Test Loss: 0.2777 Acc: 90.33% (Best: 91.10%)
+Epoch [26/30] (61.2s) lr=0.00008 | Train Loss: 0.1383 Acc: 95.17% | Test Loss: 0.2803 Acc: 90.47% (Best: 91.10%)
+Epoch [27/30] (59.8s) lr=0.00005 | Train Loss: 0.1372 Acc: 95.19% | Test Loss: 0.2775 Acc: 90.77% (Best: 91.10%)
+Epoch [28/30] (50.9s) lr=0.00003 | Train Loss: 0.1301 Acc: 95.60% | Test Loss: 0.2803 Acc: 90.50% (Best: 91.10%)
+Epoch [29/30] (49.7s) lr=0.00002 | Train Loss: 0.1260 Acc: 95.74% | Test Loss: 0.2766 Acc: 90.77% (Best: 91.10%)
+Epoch [30/30] (20.8s) lr=0.00001 | Train Loss: 0.1280 Acc: 95.59% | Test Loss: 0.2764 Acc: 90.67% (Best: 91.10%)
+训练完成！最优测试集准确率: 91.10%，结果已保存至 /data/coding/CNN_Project/CNN_code/outputs/cnn-ablation-20261207-171638/gelu/seed-44
+exit_code=0 end=2026-12-07T17:50:01+08:00

@@ -1,0 +1,12 @@
+两组 E02 已使用 CUDA 统一内存重启。
+E02_Res128/seed-43 exit_code=0
+E02_Res128/seed-44 exit_code=0
+retry_exit_code=0 end=2026-12-08T23:42:55+08:00
+outputs/batch3/E01_Res96/seed-43/train.log:训练完成！最优测试集准确率: 91.33%，结果已保存至 outputs/batch3/E01_Res96/seed-43
+outputs/batch3/E01_Res96/seed-44/train.log:训练完成！最优测试集准确率: 91.30%，结果已保存至 outputs/batch3/E01_Res96/seed-44
+outputs/batch3/E02_Res128/seed-43/train.log:训练完成！最优测试集准确率: 91.87%，结果已保存至 outputs/batch3/E02_Res128/seed-43
+outputs/batch3/E02_Res128/seed-44/train.log:训练完成！最优测试集准确率: 91.23%，结果已保存至 outputs/batch3/E02_Res128/seed-44
+outputs/batch3/E03_Epoch60/seed-43/train.log:训练完成！最优测试集准确率: 90.83%，结果已保存至 outputs/batch3/E03_Epoch60/seed-43
+outputs/batch3/resnet-lr1e4/seed-42/train.log:训练完成！最优测试集准确率: 86.07%，结果已保存至 outputs/batch3/resnet-lr1e4/seed-42
+outputs/batch3/resnet-lr1e4/seed-43/train.log:训练完成！最优测试集准确率: 87.07%，结果已保存至 outputs/batch3/resnet-lr1e4/seed-43
+batch_exit_code=1 end=2026-12-08T23:42:55+08:00

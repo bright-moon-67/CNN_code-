@@ -1,0 +1,38 @@
+group=resnet-swish seed=42 config=configs/mini_resnet_intel_swish.yaml start=2026-12-07T17:17:10+08:00
+[1/3] 加载 Intel Image Classification (64x64)...
+训练集: 14034 张 | 测试集: 3000 张
+[2/3] 构建声明式网络: MiniResNet_Intel6_GELU | 后端: GPU
+可训练参数总量: 676,742
+[3/3] 开始训练...
+Epoch [01/30] (77.3s) lr=0.00100 | Train Loss: 0.8910 Acc: 65.86% | Test Loss: 0.8385 Acc: 68.33% (Best: 68.33%)
+Epoch [02/30] (77.1s) lr=0.00100 | Train Loss: 0.6314 Acc: 77.03% | Test Loss: 0.5933 Acc: 78.17% (Best: 78.17%)
+Epoch [03/30] (77.2s) lr=0.00099 | Train Loss: 0.5442 Acc: 80.20% | Test Loss: 0.5172 Acc: 81.67% (Best: 81.67%)
+Epoch [04/30] (77.2s) lr=0.00098 | Train Loss: 0.4894 Acc: 82.56% | Test Loss: 0.4890 Acc: 81.80% (Best: 81.80%)
+Epoch [05/30] (77.2s) lr=0.00096 | Train Loss: 0.4449 Acc: 84.33% | Test Loss: 0.4008 Acc: 86.10% (Best: 86.10%)
+Epoch [06/30] (77.1s) lr=0.00093 | Train Loss: 0.4184 Acc: 85.12% | Test Loss: 0.4177 Acc: 84.73% (Best: 86.10%)
+Epoch [07/30] (77.1s) lr=0.00091 | Train Loss: 0.3910 Acc: 86.17% | Test Loss: 0.3593 Acc: 87.33% (Best: 87.33%)
+Epoch [08/30] (77.1s) lr=0.00087 | Train Loss: 0.3663 Acc: 87.08% | Test Loss: 0.3673 Acc: 87.33% (Best: 87.33%)
+Epoch [09/30] (77.3s) lr=0.00084 | Train Loss: 0.3544 Acc: 87.42% | Test Loss: 0.3601 Acc: 87.37% (Best: 87.37%)
+Epoch [10/30] (77.2s) lr=0.00080 | Train Loss: 0.3322 Acc: 88.19% | Test Loss: 0.3447 Acc: 88.13% (Best: 88.13%)
+Epoch [11/30] (66.2s) lr=0.00075 | Train Loss: 0.3257 Acc: 88.44% | Test Loss: 0.3293 Acc: 88.83% (Best: 88.83%)
+Epoch [12/30] (59.0s) lr=0.00071 | Train Loss: 0.2990 Acc: 89.60% | Test Loss: 0.3057 Acc: 89.20% (Best: 89.20%)
+Epoch [13/30] (59.0s) lr=0.00066 | Train Loss: 0.2884 Acc: 89.56% | Test Loss: 0.3346 Acc: 88.43% (Best: 89.20%)
+Epoch [14/30] (59.0s) lr=0.00061 | Train Loss: 0.2744 Acc: 90.11% | Test Loss: 0.3232 Acc: 89.33% (Best: 89.33%)
+Epoch [15/30] (59.0s) lr=0.00056 | Train Loss: 0.2663 Acc: 90.42% | Test Loss: 0.3567 Acc: 87.07% (Best: 89.33%)
+Epoch [16/30] (59.0s) lr=0.00051 | Train Loss: 0.2583 Acc: 90.78% | Test Loss: 0.2948 Acc: 90.03% (Best: 90.03%)
+Epoch [17/30] (59.0s) lr=0.00045 | Train Loss: 0.2473 Acc: 91.11% | Test Loss: 0.2912 Acc: 90.07% (Best: 90.07%)
+Epoch [18/30] (59.0s) lr=0.00040 | Train Loss: 0.2311 Acc: 91.58% | Test Loss: 0.2928 Acc: 89.80% (Best: 90.07%)
+Epoch [19/30] (59.0s) lr=0.00035 | Train Loss: 0.2221 Acc: 91.76% | Test Loss: 0.2810 Acc: 90.07% (Best: 90.07%)
+Epoch [20/30] (59.0s) lr=0.00030 | Train Loss: 0.2157 Acc: 92.35% | Test Loss: 0.2939 Acc: 89.97% (Best: 90.07%)
+Epoch [21/30] (59.0s) lr=0.00026 | Train Loss: 0.1996 Acc: 92.90% | Test Loss: 0.2751 Acc: 90.50% (Best: 90.50%)
+Epoch [22/30] (59.0s) lr=0.00021 | Train Loss: 0.1905 Acc: 93.20% | Test Loss: 0.2829 Acc: 90.77% (Best: 90.77%)
+Epoch [23/30] (59.0s) lr=0.00017 | Train Loss: 0.1769 Acc: 93.57% | Test Loss: 0.2903 Acc: 89.90% (Best: 90.77%)
+Epoch [24/30] (59.0s) lr=0.00014 | Train Loss: 0.1717 Acc: 93.74% | Test Loss: 0.2677 Acc: 91.10% (Best: 91.10%)
+Epoch [25/30] (59.0s) lr=0.00010 | Train Loss: 0.1646 Acc: 94.23% | Test Loss: 0.2729 Acc: 91.07% (Best: 91.10%)
+Epoch [26/30] (59.1s) lr=0.00008 | Train Loss: 0.1587 Acc: 94.55% | Test Loss: 0.2755 Acc: 90.60% (Best: 91.10%)
+Epoch [27/30] (59.1s) lr=0.00005 | Train Loss: 0.1503 Acc: 94.65% | Test Loss: 0.2697 Acc: 90.80% (Best: 91.10%)
+Epoch [28/30] (57.7s) lr=0.00003 | Train Loss: 0.1508 Acc: 94.81% | Test Loss: 0.2696 Acc: 91.13% (Best: 91.13%)
+Epoch [29/30] (49.4s) lr=0.00002 | Train Loss: 0.1459 Acc: 94.73% | Test Loss: 0.2700 Acc: 91.20% (Best: 91.20%)
+Epoch [30/30] (49.3s) lr=0.00001 | Train Loss: 0.1425 Acc: 94.93% | Test Loss: 0.2705 Acc: 91.00% (Best: 91.20%)
+训练完成！最优测试集准确率: 91.20%，结果已保存至 /data/coding/CNN_Project/CNN_code/outputs/cnn-ablation-20261207-171638/resnet-swish/seed-42
+exit_code=0 end=2026-12-07T17:49:39+08:00

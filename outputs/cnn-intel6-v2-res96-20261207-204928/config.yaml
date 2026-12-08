@@ -1,0 +1,44 @@
+model_name: MiniResNet_Intel6_Swish_V2_Res96
+img_size: 96
+batch_size: 64
+epochs: 45
+
+optimizer: adamw
+lr: 0.001
+min_lr: 0.00001
+warmup_epochs: 3
+weight_decay: 0.02
+default_activation: swish
+
+label_smoothing: 0.1
+bn_momentum: 0.05
+drop_last: true
+color_jitter: 0.15
+avg_downsample: true
+zero_init_residual: true
+
+layers:
+  # Stem: 32 x 96 x 96
+  - {type: conv2d, in_c: 3, out_c: 32, k: 3, stride: 1, pad: 1}
+  - {type: batchnorm2d, c: 32}
+  - {type: activation}
+
+  # Stage 1: 64 x 48 x 48
+  - {type: resblock, in_c: 32, out_c: 64, stride: 2}
+  - {type: resblock, in_c: 64, out_c: 64, stride: 1}
+
+  # Stage 2: 128 x 24 x 24
+  - {type: resblock, in_c: 64, out_c: 128, stride: 2}
+  - {type: resblock, in_c: 128, out_c: 128, stride: 1}
+
+  # Stage 3: 160 x 12 x 12
+  - {type: resblock, in_c: 128, out_c: 160, stride: 2}
+  - {type: resblock, in_c: 160, out_c: 160, stride: 1}
+
+  - {type: conv1x1, in_c: 160, out_c: 160, stride: 1}
+  - {type: batchnorm2d, c: 160}
+  - {type: activation}
+
+  - {type: global_avgpool}
+  - {type: dropout, p: 0.25}
+  - {type: linear, in_f: 160, out_f: 6}

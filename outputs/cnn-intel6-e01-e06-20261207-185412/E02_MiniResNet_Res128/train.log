@@ -1,0 +1,39 @@
+E02_MiniResNet_Res128 start=2026-12-07T19:07:01+08:00 config=configs/CNN_Intel6_8_Accuracy_Experiments/E02_MiniResNet_Res128.yaml seed=42
+[1/3] 加载 Intel Image Classification (128x128)...
+训练集: 14034 张 | 测试集: 3000 张
+[2/3] 构建声明式网络: MiniResNet_Intel6_Swish_E02_Res128 | 后端: GPU
+可训练参数总量: 676,742
+[3/3] 开始训练...
+Epoch [01/30] (50.6s) lr=0.00100 | Train Loss: 0.9079 Acc: 64.94% | Test Loss: 0.7662 Acc: 71.93% (Best: 71.93%)
+Epoch [02/30] (50.7s) lr=0.00100 | Train Loss: 0.6140 Acc: 77.80% | Test Loss: 0.5390 Acc: 79.83% (Best: 79.83%)
+Epoch [03/30] (50.7s) lr=0.00099 | Train Loss: 0.5165 Acc: 81.32% | Test Loss: 0.4871 Acc: 81.57% (Best: 81.57%)
+Epoch [04/30] (62.7s) lr=0.00098 | Train Loss: 0.4588 Acc: 83.73% | Test Loss: 0.4753 Acc: 83.30% (Best: 83.30%)
+Epoch [05/30] (252.1s) lr=0.00096 | Train Loss: 0.4221 Acc: 84.97% | Test Loss: 0.4055 Acc: 86.17% (Best: 86.17%)
+Epoch [06/30] (251.7s) lr=0.00093 | Train Loss: 0.4002 Acc: 85.86% | Test Loss: 0.3883 Acc: 85.77% (Best: 86.17%)
+Epoch [07/30] (252.0s) lr=0.00091 | Train Loss: 0.3699 Acc: 86.94% | Test Loss: 0.4021 Acc: 85.23% (Best: 86.17%)
+Epoch [08/30] (251.5s) lr=0.00087 | Train Loss: 0.3552 Acc: 87.57% | Test Loss: 0.3487 Acc: 87.50% (Best: 87.50%)
+Epoch [09/30] (251.9s) lr=0.00084 | Train Loss: 0.3379 Acc: 88.02% | Test Loss: 0.3619 Acc: 86.67% (Best: 87.50%)
+Epoch [10/30] (252.0s) lr=0.00080 | Train Loss: 0.3198 Acc: 88.67% | Test Loss: 0.3421 Acc: 88.07% (Best: 88.07%)
+Epoch [11/30] (176.9s) lr=0.00075 | Train Loss: 0.3114 Acc: 89.06% | Test Loss: 0.3433 Acc: 88.13% (Best: 88.13%)
+Epoch [12/30] (98.5s) lr=0.00071 | Train Loss: 0.2928 Acc: 89.79% | Test Loss: 0.3004 Acc: 88.63% (Best: 88.63%)
+Epoch [13/30] (98.6s) lr=0.00066 | Train Loss: 0.2791 Acc: 90.20% | Test Loss: 0.2955 Acc: 89.00% (Best: 89.00%)
+Epoch [14/30] (98.6s) lr=0.00061 | Train Loss: 0.2665 Acc: 90.59% | Test Loss: 0.3348 Acc: 88.27% (Best: 89.00%)
+Epoch [15/30] (98.5s) lr=0.00056 | Train Loss: 0.2590 Acc: 90.84% | Test Loss: 0.3509 Acc: 88.00% (Best: 89.00%)
+Epoch [16/30] (98.5s) lr=0.00051 | Train Loss: 0.2492 Acc: 91.15% | Test Loss: 0.2822 Acc: 90.00% (Best: 90.00%)
+Epoch [17/30] (52.2s) lr=0.00045 | Train Loss: 0.2431 Acc: 91.51% | Test Loss: 0.2843 Acc: 89.03% (Best: 90.00%)
+Epoch [18/30] (50.7s) lr=0.00040 | Train Loss: 0.2243 Acc: 91.96% | Test Loss: 0.2685 Acc: 90.47% (Best: 90.47%)
+Epoch [19/30] (50.8s) lr=0.00035 | Train Loss: 0.2223 Acc: 92.25% | Test Loss: 0.2767 Acc: 89.93% (Best: 90.47%)
+Epoch [20/30] (50.7s) lr=0.00030 | Train Loss: 0.2120 Acc: 92.46% | Test Loss: 0.2833 Acc: 90.07% (Best: 90.47%)
+Epoch [21/30] (50.7s) lr=0.00026 | Train Loss: 0.1975 Acc: 92.87% | Test Loss: 0.2706 Acc: 90.23% (Best: 90.47%)
+Epoch [22/30] (50.7s) lr=0.00021 | Train Loss: 0.1897 Acc: 93.14% | Test Loss: 0.2697 Acc: 90.57% (Best: 90.57%)
+Epoch [23/30] (50.8s) lr=0.00017 | Train Loss: 0.1838 Acc: 93.30% | Test Loss: 0.2745 Acc: 89.90% (Best: 90.57%)
+Epoch [24/30] (50.7s) lr=0.00014 | Train Loss: 0.1767 Acc: 93.84% | Test Loss: 0.2595 Acc: 90.93% (Best: 90.93%)
+Epoch [25/30] (50.7s) lr=0.00010 | Train Loss: 0.1678 Acc: 94.18% | Test Loss: 0.2532 Acc: 91.17% (Best: 91.17%)
+Epoch [26/30] (50.8s) lr=0.00008 | Train Loss: 0.1621 Acc: 94.43% | Test Loss: 0.2622 Acc: 91.07% (Best: 91.17%)
+Epoch [27/30] (50.8s) lr=0.00005 | Train Loss: 0.1566 Acc: 94.48% | Test Loss: 0.2525 Acc: 91.13% (Best: 91.17%)
+Epoch [28/30] (50.8s) lr=0.00003 | Train Loss: 0.1532 Acc: 94.63% | Test Loss: 0.2492 Acc: 91.37% (Best: 91.37%)
+Epoch [29/30] (50.8s) lr=0.00002 | Train Loss: 0.1521 Acc: 94.76% | Test Loss: 0.2520 Acc: 91.00% (Best: 91.37%)
+Epoch [30/30] (50.8s) lr=0.00001 | Train Loss: 0.1460 Acc: 94.88% | Test Loss: 0.2545 Acc: 91.13% (Best: 91.37%)
+训练完成！最优测试集准确率: 91.37%，结果已保存至 /data/coding/CNN_Project/CNN_code/outputs/cnn-intel6-e01-e06-20261207-185412/E02_MiniResNet_Res128
+E02_MiniResNet_Res128 exit_code=0 end=2026-12-07T19:59:00+08:00
+E02_MiniResNet_Res128 exit_code=0 end=2026-12-07T19:59:01+08:00
