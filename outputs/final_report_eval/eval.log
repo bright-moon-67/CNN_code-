@@ -1,0 +1,34 @@
+========== [1/4] 数值梯度校验 (float64 中心差分) ==========
+[Conv2d (im2col)         ] dx 相对误差: 1.635196e-10
+[Conv1x1                 ] dx 相对误差: 1.137420e-11
+[BatchNorm2d             ] dx 相对误差: 1.089038e-07
+[GELU                    ] dx 相对误差: 3.012007e-05
+[Swish                   ] dx 相对误差: 1.402998e-05
+[ResidualBlock           ] dx 相对误差: 5.584839e-06
+[ReLU                    ] dx 相对误差: 1.959200e-11
+[ResidualBlock (V2 AvgDS)] dx 相对误差: 4.397639e-07
+
+========== [2/4] MiniResNet-V2 (96x96) TTA 与 3 种子集成评测 ==========
+已加载测试集: 3000 张 (96x96)
+Seed 42 | 单模型: 92.03% (2761/3000, NLL=0.2937) | +TTA: 92.27% (2768/3000, NLL=0.2905)
+Seed 43 | 单模型: 92.13% (2764/3000, NLL=0.2913) | +TTA: 92.00% (2760/3000, NLL=0.2908)
+Seed 44 | 单模型: 92.43% (2773/3000, NLL=0.2856) | +TTA: 92.53% (2776/3000, NLL=0.2839)
+=> 单模型 3 种子均值 ± SD : 92.20% ± 0.21% (NLL=0.2902)
+=> +TTA   3 种子均值 ± SD : 92.27% ± 0.27% (NLL=0.2884)
+=> 3 种子集成 (无 TTA)    : 92.53% (2776/3000, NLL=0.2763)
+=> 3 种子集成 + TTA       : 92.40% (2772/3000, NLL=0.2766)
+已保存混淆矩阵图: ./outputs/final_report_eval/fig8_confusion_matrix_v2_ensemble_tta.png 与 ./outputs/final_report_eval/fig8_confusion_matrix_v2_seed44.png
+
+========== [3/4] 6 类别纯手推 Grad-CAM 热力图生成 ==========
+已保存 6 类 Grad-CAM 热力图: ./outputs/final_report_eval/fig9_gradcam_v2_6classes.png (样本索引: [123, 688, 1380, 1736, 2315, 2820])
+
+========== [4/4] CPU (NumPy) vs GPU (CuPy) 矩阵运算加速比实测 ==========
+[GPU (CuPy) ] 单批耗时:    37.8 ms/batch | 吞吐量:  1691.9 img/s | 折合单轮(14034张):    8.3 s
+[CPU (NumPy)] 单批耗时:  9660.3 ms/batch | 吞吐量:     6.6 img/s | 折合单轮(14034张): 2118.3 s
+=> GPU 相对纯 CPU (im2col+NumPy) 实测加速比: 255.36x
+
+全部收尾评测完成！结果已写入:
+  - ./outputs/final_report_eval/summary.md
+  - ./outputs/final_report_eval/summary.json
+  - ./outputs/final_report_eval/fig8_confusion_matrix_v2_ensemble_tta.png
+  - ./outputs/final_report_eval/fig9_gradcam_v2_6classes.png

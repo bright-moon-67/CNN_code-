@@ -1,0 +1,386 @@
+{
+  "grad_check": {
+    "Conv2d (im2col)": 1.6351959217266136e-10,
+    "Conv1x1": 1.1374196123332918e-11,
+    "BatchNorm2d": 1.0890381988670156e-07,
+    "GELU": 3.0120069895350016e-05,
+    "Swish": 1.402997690091062e-05,
+    "ResidualBlock": 5.584839187242055e-06,
+    "ReLU": 1.9592001959981496e-11,
+    "ResidualBlock (V2 AvgDS)": 4.3976391213781095e-07
+  },
+  "v2_eval": {
+    "single_per_seed": {
+      "42": {
+        "acc_pct": 92.03333333333333,
+        "correct": 2761,
+        "total": 3000,
+        "nll_loss": 0.2936628992764433
+      },
+      "43": {
+        "acc_pct": 92.13333333333334,
+        "correct": 2764,
+        "total": 3000,
+        "nll_loss": 0.2913249324253933
+      },
+      "44": {
+        "acc_pct": 92.43333333333334,
+        "correct": 2773,
+        "total": 3000,
+        "nll_loss": 0.285604145291204
+      }
+    },
+    "tta_per_seed": {
+      "42": {
+        "acc_pct": 92.26666666666667,
+        "correct": 2768,
+        "total": 3000,
+        "nll_loss": 0.290533661475268
+      },
+      "43": {
+        "acc_pct": 92.0,
+        "correct": 2760,
+        "total": 3000,
+        "nll_loss": 0.29077933199749917
+      },
+      "44": {
+        "acc_pct": 92.53333333333333,
+        "correct": 2776,
+        "total": 3000,
+        "nll_loss": 0.2838663588063307
+      }
+    },
+    "single_mean_acc_pct": 92.2,
+    "single_sd_acc_pct": 0.21,
+    "single_mean_nll": 0.2902,
+    "tta_mean_acc_pct": 92.27,
+    "tta_sd_acc_pct": 0.27,
+    "tta_mean_nll": 0.2884,
+    "ensemble_no_tta": {
+      "acc_pct": 92.53333333333333,
+      "correct": 2776,
+      "total": 3000,
+      "nll_loss": 0.2762630863363893
+    },
+    "ensemble_with_tta": {
+      "acc_pct": 92.4,
+      "correct": 2772,
+      "total": 3000,
+      "nll_loss": 0.27658483015691576
+    }
+  },
+  "confusion_matrix_ensemble_tta": {
+    "counts": [
+      [
+        396,
+        0,
+        1,
+        1,
+        3,
+        36
+      ],
+      [
+        0,
+        469,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        0,
+        488,
+        44,
+        14,
+        4
+      ],
+      [
+        2,
+        1,
+        40,
+        473,
+        9,
+        0
+      ],
+      [
+        4,
+        3,
+        12,
+        8,
+        480,
+        3
+      ],
+      [
+        23,
+        1,
+        3,
+        3,
+        5,
+        466
+      ]
+    ],
+    "row_norm_pct": [
+      [
+        90.62,
+        0.0,
+        0.23,
+        0.23,
+        0.69,
+        8.24
+      ],
+      [
+        0.0,
+        98.95,
+        0.21,
+        0.42,
+        0.21,
+        0.21
+      ],
+      [
+        0.54,
+        0.0,
+        88.25,
+        7.96,
+        2.53,
+        0.72
+      ],
+      [
+        0.38,
+        0.19,
+        7.62,
+        90.1,
+        1.71,
+        0.0
+      ],
+      [
+        0.78,
+        0.59,
+        2.35,
+        1.57,
+        94.12,
+        0.59
+      ],
+      [
+        4.59,
+        0.2,
+        0.6,
+        0.6,
+        1.0,
+        93.01
+      ]
+    ],
+    "per_class_metrics": [
+      {
+        "class": "buildings",
+        "support": 437,
+        "precision_pct": 92.52,
+        "recall_pct": 90.62,
+        "f1_pct": 91.56
+      },
+      {
+        "class": "forest",
+        "support": 474,
+        "precision_pct": 98.95,
+        "recall_pct": 98.95,
+        "f1_pct": 98.95
+      },
+      {
+        "class": "glacier",
+        "support": 553,
+        "precision_pct": 89.54,
+        "recall_pct": 88.25,
+        "f1_pct": 88.89
+      },
+      {
+        "class": "mountain",
+        "support": 525,
+        "precision_pct": 89.08,
+        "recall_pct": 90.1,
+        "f1_pct": 89.58
+      },
+      {
+        "class": "sea",
+        "support": 510,
+        "precision_pct": 93.75,
+        "recall_pct": 94.12,
+        "f1_pct": 93.93
+      },
+      {
+        "class": "street",
+        "support": 501,
+        "precision_pct": 91.37,
+        "recall_pct": 93.01,
+        "f1_pct": 92.19
+      }
+    ]
+  },
+  "confusion_matrix_best_single": {
+    "seed": 44,
+    "counts": [
+      [
+        399,
+        0,
+        1,
+        1,
+        4,
+        32
+      ],
+      [
+        0,
+        469,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        4,
+        1,
+        490,
+        47,
+        8,
+        3
+      ],
+      [
+        1,
+        1,
+        38,
+        478,
+        7,
+        0
+      ],
+      [
+        2,
+        2,
+        19,
+        11,
+        474,
+        2
+      ],
+      [
+        25,
+        2,
+        3,
+        3,
+        5,
+        463
+      ]
+    ],
+    "row_norm_pct": [
+      [
+        91.3,
+        0.0,
+        0.23,
+        0.23,
+        0.92,
+        7.32
+      ],
+      [
+        0.0,
+        98.95,
+        0.21,
+        0.42,
+        0.21,
+        0.21
+      ],
+      [
+        0.72,
+        0.18,
+        88.61,
+        8.5,
+        1.45,
+        0.54
+      ],
+      [
+        0.19,
+        0.19,
+        7.24,
+        91.05,
+        1.33,
+        0.0
+      ],
+      [
+        0.39,
+        0.39,
+        3.73,
+        2.16,
+        92.94,
+        0.39
+      ],
+      [
+        4.99,
+        0.4,
+        0.6,
+        0.6,
+        1.0,
+        92.42
+      ]
+    ],
+    "per_class_metrics": [
+      {
+        "class": "buildings",
+        "support": 437,
+        "precision_pct": 92.58,
+        "recall_pct": 91.3,
+        "f1_pct": 91.94
+      },
+      {
+        "class": "forest",
+        "support": 474,
+        "precision_pct": 98.74,
+        "recall_pct": 98.95,
+        "f1_pct": 98.84
+      },
+      {
+        "class": "glacier",
+        "support": 553,
+        "precision_pct": 88.77,
+        "recall_pct": 88.61,
+        "f1_pct": 88.69
+      },
+      {
+        "class": "mountain",
+        "support": 525,
+        "precision_pct": 88.19,
+        "recall_pct": 91.05,
+        "f1_pct": 89.6
+      },
+      {
+        "class": "sea",
+        "support": 510,
+        "precision_pct": 94.99,
+        "recall_pct": 92.94,
+        "f1_pct": 93.95
+      },
+      {
+        "class": "street",
+        "support": 501,
+        "precision_pct": 92.42,
+        "recall_pct": 92.42,
+        "f1_pct": 92.42
+      }
+    ]
+  },
+  "gradcam_sample_indices": [
+    123,
+    688,
+    1380,
+    1736,
+    2315,
+    2820
+  ],
+  "backend_speed_benchmark": {
+    "GPU (CuPy)": {
+      "ms_per_batch": 37.83,
+      "imgs_per_sec": 1691.9,
+      "est_epoch_s": 8.29
+    },
+    "CPU (NumPy)": {
+      "ms_per_batch": 9660.27,
+      "imgs_per_sec": 6.63,
+      "est_epoch_s": 2118.32
+    },
+    "speedup_x": 255.36
+  }
+}
