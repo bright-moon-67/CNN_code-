@@ -1,0 +1,38 @@
+group=resnet-narrow seed=44 config=configs/mini_resnet_intel_narrow.yaml start=2026-12-09T08:15:20+08:00
+[1/3] 加载 Intel Image Classification (64x64)...
+训练集: 14034 张 | 测试集: 3000 张
+[2/3] 构建声明式网络: MiniResNet_Intel6_Swish_Narrow | 后端: GPU
+可训练参数总量: 170,438
+[3/3] 开始训练...
+Epoch [01/30] (46.6s) lr=0.00100 | Train Loss: 0.9857 Acc: 61.74% | Test Loss: 0.7188 Acc: 73.17% (Best: 73.17%)
+Epoch [02/30] (41.8s) lr=0.00100 | Train Loss: 0.7010 Acc: 74.55% | Test Loss: 0.6607 Acc: 75.20% (Best: 75.20%)
+Epoch [03/30] (42.9s) lr=0.00099 | Train Loss: 0.6054 Acc: 77.97% | Test Loss: 0.5609 Acc: 78.60% (Best: 78.60%)
+Epoch [04/30] (42.6s) lr=0.00098 | Train Loss: 0.5562 Acc: 79.76% | Test Loss: 0.5722 Acc: 78.70% (Best: 78.70%)
+Epoch [05/30] (42.8s) lr=0.00096 | Train Loss: 0.5191 Acc: 81.59% | Test Loss: 0.5141 Acc: 81.57% (Best: 81.57%)
+Epoch [06/30] (42.6s) lr=0.00093 | Train Loss: 0.4838 Acc: 82.83% | Test Loss: 0.4486 Acc: 83.83% (Best: 83.83%)
+Epoch [07/30] (42.6s) lr=0.00091 | Train Loss: 0.4644 Acc: 83.48% | Test Loss: 0.4714 Acc: 82.73% (Best: 83.83%)
+Epoch [08/30] (42.7s) lr=0.00087 | Train Loss: 0.4357 Acc: 84.40% | Test Loss: 0.4226 Acc: 85.60% (Best: 85.60%)
+Epoch [09/30] (42.4s) lr=0.00084 | Train Loss: 0.4128 Acc: 85.45% | Test Loss: 0.4106 Acc: 85.70% (Best: 85.70%)
+Epoch [10/30] (42.7s) lr=0.00080 | Train Loss: 0.3953 Acc: 86.01% | Test Loss: 0.3795 Acc: 86.30% (Best: 86.30%)
+Epoch [11/30] (42.5s) lr=0.00075 | Train Loss: 0.3853 Acc: 86.61% | Test Loss: 0.3538 Acc: 87.57% (Best: 87.57%)
+Epoch [12/30] (42.7s) lr=0.00071 | Train Loss: 0.3696 Acc: 86.73% | Test Loss: 0.3768 Acc: 87.27% (Best: 87.57%)
+Epoch [13/30] (43.0s) lr=0.00066 | Train Loss: 0.3683 Acc: 87.14% | Test Loss: 0.3498 Acc: 87.50% (Best: 87.57%)
+Epoch [14/30] (42.9s) lr=0.00061 | Train Loss: 0.3550 Acc: 87.24% | Test Loss: 0.3455 Acc: 87.97% (Best: 87.97%)
+Epoch [15/30] (42.9s) lr=0.00056 | Train Loss: 0.3353 Acc: 87.94% | Test Loss: 0.3265 Acc: 88.17% (Best: 88.17%)
+Epoch [16/30] (42.9s) lr=0.00051 | Train Loss: 0.3217 Acc: 88.66% | Test Loss: 0.3318 Acc: 88.20% (Best: 88.20%)
+Epoch [17/30] (42.4s) lr=0.00045 | Train Loss: 0.3136 Acc: 88.77% | Test Loss: 0.3205 Acc: 88.53% (Best: 88.53%)
+Epoch [18/30] (42.7s) lr=0.00040 | Train Loss: 0.2952 Acc: 89.67% | Test Loss: 0.3277 Acc: 88.17% (Best: 88.53%)
+Epoch [19/30] (42.6s) lr=0.00035 | Train Loss: 0.2910 Acc: 89.56% | Test Loss: 0.3189 Acc: 88.20% (Best: 88.53%)
+Epoch [20/30] (42.7s) lr=0.00030 | Train Loss: 0.2892 Acc: 89.50% | Test Loss: 0.3140 Acc: 88.90% (Best: 88.90%)
+Epoch [21/30] (42.7s) lr=0.00026 | Train Loss: 0.2846 Acc: 89.77% | Test Loss: 0.3061 Acc: 88.60% (Best: 88.90%)
+Epoch [22/30] (42.6s) lr=0.00021 | Train Loss: 0.2715 Acc: 90.15% | Test Loss: 0.3037 Acc: 88.67% (Best: 88.90%)
+Epoch [23/30] (42.8s) lr=0.00017 | Train Loss: 0.2636 Acc: 90.45% | Test Loss: 0.2940 Acc: 88.97% (Best: 88.97%)
+Epoch [24/30] (42.6s) lr=0.00014 | Train Loss: 0.2630 Acc: 90.70% | Test Loss: 0.2967 Acc: 89.17% (Best: 89.17%)
+Epoch [25/30] (42.7s) lr=0.00010 | Train Loss: 0.2570 Acc: 90.97% | Test Loss: 0.2889 Acc: 89.17% (Best: 89.17%)
+Epoch [26/30] (43.0s) lr=0.00008 | Train Loss: 0.2494 Acc: 91.01% | Test Loss: 0.2863 Acc: 89.57% (Best: 89.57%)
+Epoch [27/30] (42.4s) lr=0.00005 | Train Loss: 0.2462 Acc: 91.20% | Test Loss: 0.2848 Acc: 89.40% (Best: 89.57%)
+Epoch [28/30] (42.8s) lr=0.00003 | Train Loss: 0.2447 Acc: 91.38% | Test Loss: 0.2883 Acc: 89.30% (Best: 89.57%)
+Epoch [29/30] (42.6s) lr=0.00002 | Train Loss: 0.2437 Acc: 91.10% | Test Loss: 0.2869 Acc: 89.53% (Best: 89.57%)
+Epoch [30/30] (42.6s) lr=0.00001 | Train Loss: 0.2398 Acc: 91.40% | Test Loss: 0.2854 Acc: 89.57% (Best: 89.57%)
+训练完成！最优测试集准确率: 89.57%，结果已保存至 outputs/batch2_30ep/resnet-narrow/seed-44
+exit_code=0 end=2026-12-09T08:36:59+08:00
